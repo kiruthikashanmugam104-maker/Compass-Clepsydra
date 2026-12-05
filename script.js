@@ -266,7 +266,13 @@ function drawWaterMeter() {
 
 function drawTemperature() {
 
-    ctx.fillStyle = "#ffffff";
+    if (temperature === "NORMAL") {
+        ctx.fillStyle = "#ffffff";
+    } else if (temperature === "EXPANSION") {
+        ctx.fillStyle = "#ff9f43";
+    } else {
+        ctx.fillStyle = "#55c7ff";
+    }
     ctx.font = "bold 20px Arial";
     ctx.textAlign = "left";
 
