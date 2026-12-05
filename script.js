@@ -496,11 +496,12 @@ document.addEventListener("keydown", function(event) {
     if (key === "arrowright" || key === "d") {
         compassAngle = Math.min(Math.PI, compassAngle + 0.05);
     }
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+    }
 
 });
-if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
-    event.preventDefault();
-}
+
 
 // ======================================
 // BUTTON EVENTS
