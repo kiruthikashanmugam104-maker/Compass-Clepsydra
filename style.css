@@ -1,0 +1,185 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b2d, #102f46, #061421);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* Main Container */
+.game-container {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+/* Header */
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #f5c76b;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a9c5d8;
+    font-size: 15px;
+}
+
+/* HUD Section */
+.game-hud {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* HUD Cards */
+.hud-item {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(245, 199, 107, 0.4);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hud-item span {
+    display: block;
+    color: #a9c5d8;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.hud-item h2 {
+    color: #f5c76b;
+    font-size: 22px;
+}
+
+/* Game Area */
+.game-area {
+    position: relative;
+    width: 100%;
+    background: #061421;
+    border: 3px solid #d6a94e;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Canvas */
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #0b3047;
+}
+
+/* Game Overlay */
+.game-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 18, 30, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-overlay h2 {
+    color: #f5c76b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.game-overlay p {
+    color: #d2e2eb;
+    font-size: 15px;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #e8b85e, #b9812e);
+    color: #071b2d;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 28px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(245, 199, 107, 0.3);
+}
+
+/* Instructions */
+.instructions {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    margin-top: 20px;
+    padding: 20px;
+    text-align: left;
+}
+
+.instructions h3 {
+    color: #f5c76b;
+    margin-bottom: 12px;
+}
+
+.instructions p {
+    color: #c5d7e3;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* Restart Button */
+#restartButton {
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    color: #7896aa;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .game-hud {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .game-overlay h2 {
+        font-size: 23px;
+    }
+
+    .instructions {
+        text-align: left;
+    }
+}

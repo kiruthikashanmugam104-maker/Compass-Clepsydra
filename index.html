@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compass Clepsydra | Arcade Game</title>
+
+    <meta name="description" content="An arcade game featuring compass-inspired water clocks, timing challenges and temperature cycles.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- Game Header -->
+        <header>
+            <h1>🧭 COMPASS CLEPSYDRA</h1>
+            <p>Master the water. Control the compass. Survive the storm.</p>
+        </header>
+
+        <!-- Game HUD -->
+        <section class="game-hud">
+
+            <div class="hud-item">
+                <span>LEVEL</span>
+                <h2 id="level">1</h2>
+            </div>
+
+            <div class="hud-item">
+                <span>SCORE</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="hud-item">
+                <span>TIME</span>
+                <h2 id="timer">60</h2>
+            </div>
+
+            <div class="hud-item">
+                <span>TEMPERATURE</span>
+                <h2 id="temperature">NORMAL</h2>
+            </div>
+
+        </section>
+
+        <!-- Game Canvas -->
+        <main class="game-area">
+
+            <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+            <!-- Game Start / End Overlay -->
+            <div class="game-overlay" id="overlay">
+
+                <h2 id="overlayTitle">COMPASS CLEPSYDRA</h2>
+
+                <p id="overlayMessage">
+                    Control the water clock and match the vessel levels!
+                </p>
+
+                <button id="startButton">START GAME</button>
+
+            </div>
+
+        </main>
+
+        <!-- Instructions -->
+        <section class="instructions">
+
+            <h3>HOW TO PLAY</h3>
+
+            <p>⌨
