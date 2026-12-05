@@ -235,7 +235,13 @@ function drawWaterMeter() {
     ctx.fillStyle = "#173f52";
     ctx.fillRect(x, y, width, height);
 
-    ctx.fillStyle = "#38a6c7";
+    if (waterLevel >= 80) {
+        ctx.fillStyle = "#e85d4a";
+    } else if (waterLevel >= 50) {
+        ctx.fillStyle = "#f5c76b";
+    } else {
+        ctx.fillStyle = "#38a6c7";
+    }
 
     ctx.fillRect(
         x,
