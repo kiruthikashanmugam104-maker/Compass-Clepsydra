@@ -267,7 +267,7 @@ function drawWaterMeter() {
 function drawTemperature() {
 
     ctx.fillStyle = "#ffffff";
-    ctx.font = "18px Arial";
+    ctx.font = "bold 20px Arial";
     ctx.textAlign = "left";
 
     ctx.fillText(
