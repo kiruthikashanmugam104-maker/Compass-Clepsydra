@@ -513,3 +513,15 @@ restartButton.addEventListener("click", restartGame);
 drawGame();
 
 requestAnimationFrame(gameLoop);
+
+document.addEventListener("keydown", function(event) {
+    if (event.code === "Space" && !gameRunning) {
+        event.preventDefault();
+
+        if (gameOver) {
+            restartGame();
+        } else {
+            startGame();
+        }
+    }
+});
