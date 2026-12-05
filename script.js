@@ -486,7 +486,17 @@ document.addEventListener("keydown", function(event) {
 // BUTTON EVENTS
 // ======================================
 
-startButton.addEventListener("click", startGame);
+// BUTTON EVENTS
+
+startButton.addEventListener("click", function() {
+
+    if (gameOver) {
+        restartGame();
+    } else {
+        startGame();
+    }
+
+});
 
 restartButton.addEventListener("click", restartGame);
 
