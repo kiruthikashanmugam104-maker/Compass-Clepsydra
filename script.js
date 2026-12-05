@@ -479,11 +479,11 @@ document.addEventListener("keydown", function(event) {
     }
 
     if (key === "arrowleft" || key === "a") {
-        compassAngle -= 0.05;
+        compassAngle = Math.max(-Math.PI, compassAngle - 0.05);
     }
 
     if (key === "arrowright" || key === "d") {
-        compassAngle += 0.05;
+        compassAngle = Math.min(Math.PI, compassAngle + 0.05);
     }
 
 });
