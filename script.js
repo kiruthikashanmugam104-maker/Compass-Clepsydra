@@ -492,8 +492,6 @@ document.addEventListener("keydown", function(event) {
 // BUTTON EVENTS
 // ======================================
 
-// BUTTON EVENTS
-
 startButton.addEventListener("click", function() {
 
     if (gameOver) {
@@ -514,14 +512,26 @@ drawGame();
 
 requestAnimationFrame(gameLoop);
 
-document.addEventListener("keydown", function(event) {
-    if (event.code === "Space" && !gameRunning) {
-        event.preventDefault();
+// ======================================
+// SPACEBAR CONTROL
+// ======================================
 
-        if (gameOver) {
-            restartGame();
-        } else {
-            startGame();
-        }
+document.addEventListener("keydown", function(event) {
+
+    if (event.code !== "Space") {
+        return;
     }
+
+    event.preventDefault();
+
+    if (event.repeat || gameRunning) {
+        return;
+    }
+
+    if (gameOver) {
+        restartGame();
+    } else {
+        startGame();
+    }
+
 });
