@@ -353,12 +353,20 @@ function updateGame(deltaTime) {
     // Game Timer
     timerAccumulator += deltaTime;
 
-    if (timerAccumulator >= 1) {
+    while (timerAccumulator >= 1) {
 
         timeLeft--;
-        timerAccumulator = 0;
+
+        timerAccumulator -= 1;
 
         timerText.textContent = timeLeft;
+
+        if (timeLeft <= 0) {
+
+            endGame(false);
+            return;
+
+        }
 
     }
 
