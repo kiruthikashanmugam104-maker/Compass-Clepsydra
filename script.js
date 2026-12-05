@@ -493,7 +493,7 @@ document.addEventListener("keydown", function(event) {
     if (key === "arrowleft" || key === "a") {
         compassAngle = Math.max(
             -Math.PI,
-            compassAngle - 0.03
+            compassAngle - 0.04
         );
     }
 
@@ -501,7 +501,7 @@ document.addEventListener("keydown", function(event) {
     if (key === "arrowright" || key === "d") {
         compassAngle = Math.min(
             Math.PI,
-            compassAngle + 0.03
+            compassAngle + 0.04
         );
     }
 
