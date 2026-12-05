@@ -149,8 +149,8 @@ function drawCompass() {
     ctx.fill();
 
     // Display Compass Angle
-    ctx.fillStyle = "#ffffff";
-    ctx.font = "14px Arial";
+    ctx.fillStyle = Math.abs(compassAngle) >= Math.PI ? "#ff6b6b" : "#ffffff";
+    ctx.font = "bold 14px Arial";
     ctx.textAlign = "center";
 
     ctx.fillText(
