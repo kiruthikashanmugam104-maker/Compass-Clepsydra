@@ -253,7 +253,7 @@ function drawWaterMeter() {
     ctx.textAlign = "left";
 
     ctx.fillText(
-        "WATER METER: " + Math.floor(waterLevel) + "%",
+        "WATER METER: " + Math.round(waterLevel) + "%",
         x,
         y - 15
     );
