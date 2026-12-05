@@ -498,6 +498,9 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
+if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+}
 
 // ======================================
 // BUTTON EVENTS
