@@ -156,7 +156,7 @@ function drawCompass() {
     ctx.fillText(
         "ANGLE: " + Math.round(compassAngle * 180 / Math.PI) + "°",
         compassX,
-        compassY + 120  
+        compassY + 120
     );
 
     ctx.restore();
@@ -474,34 +474,38 @@ function restartGame() {
 
 document.addEventListener("keydown", function(event) {
 
-    if (!gameRunning) {
-        return;
-    }
-
     const key = event.key.toLowerCase();
 
+    // Prevent page scrolling with arrow keys
     if (
         key === "arrowleft" ||
-        key === "arrowright" ||
-        key === "a" ||
-        key === "d"
+        key === "arrowright"
     ) {
         event.preventDefault();
     }
 
-    if (key === "arrowleft" || key === "a") {
-        compassAngle = Math.max(-Math.PI, compassAngle - 0.03);
+    // Stop compass rotation when game is not running
+    if (!gameRunning) {
+        return;
     }
 
-    if (key === "arrowright" || key === "d") {
-        compassAngle = Math.min(Math.PI, compassAngle + 0.03);
+    // Rotate compass left
+    if (key === "arrowleft" || key === "a") {
+        compassAngle = Math.max(
+            -Math.PI,
+            compassAngle - 0.03
+        );
     }
-    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
-        event.preventDefault();
+
+    // Rotate compass right
+    if (key === "arrowright" || key === "d") {
+        compassAngle = Math.min(
+            Math.PI,
+            compassAngle + 0.03
+        );
     }
 
 });
-
 
 // ======================================
 // BUTTON EVENTS
