@@ -148,6 +148,17 @@ function drawCompass() {
     ctx.fillStyle = "#f5c76b";
     ctx.fill();
 
+    // Display Compass Angle
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "14px Arial";
+    ctx.textAlign = "center";
+
+    ctx.fillText(
+        "ANGLE: " + Math.round(compassAngle * 180 / Math.PI) + "°",
+        compassX,
+        compassY + 120  
+    );
+
     ctx.restore();
 
     // Center Point
