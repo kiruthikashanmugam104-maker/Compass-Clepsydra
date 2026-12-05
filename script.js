@@ -461,22 +461,28 @@ function restartGame() {
 // KEYBOARD CONTROLS
 // ======================================
 
-
 document.addEventListener("keydown", function(event) {
 
     if (!gameRunning) {
         return;
     }
 
-    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    const key = event.key.toLowerCase();
+
+    if (
+        key === "arrowleft" ||
+        key === "arrowright" ||
+        key === "a" ||
+        key === "d"
+    ) {
         event.preventDefault();
     }
 
-    if (event.key === "ArrowLeft") {
+    if (key === "arrowleft" || key === "a") {
         compassAngle -= 0.05;
     }
 
-    if (event.key === "ArrowRight") {
+    if (key === "arrowright" || key === "d") {
         compassAngle += 0.05;
     }
 
